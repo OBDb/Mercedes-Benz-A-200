@@ -1,5 +1,5 @@
 command_id: 7E5.226071
 test_cases:
 - expected_values:
-    MERCEDES_CNVRTR_REQ_V: 25
+    A200_7E5_6071_RAW: 1000
   response: 7ED0562607103E8
