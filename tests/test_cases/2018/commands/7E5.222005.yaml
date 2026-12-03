@@ -1,8 +1,8 @@
 command_id: 7E5.222005
 test_cases:
 - expected_values:
-    MERCEDES_AUX_V: 11.9851
+    A200_AUX_V: 11.9851
   response: 7ED0462200576
 - expected_values:
-    MERCEDES_AUX_V: 15.03216
+    A200_AUX_V: 15.03216
   response: 7ED0462200594
