@@ -1,0 +1,11 @@
+command_id: 7E5.7ED.222006
+test_cases:
+- expected_values:
+    A200_KLEMME_87_FEEDBACK: 14.92168
+  response: 7ED0562200602FC
+- expected_values:
+    A200_KLEMME_87_FEEDBACK: 14.94122
+  response: 7ED0562200602FD
+- expected_values:
+    A200_KLEMME_87_FEEDBACK: 14.96075
+  response: 7ED0562200602FE

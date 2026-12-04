@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.222095
+test_cases:
+- expected_values:
+    A200_EOT: 44.55
+  response: '7E80462209549'
+- expected_values:
+    A200_EOT: 108
+  response: '7E80462209578'
+- expected_values:
+    A200_EOT: 110.7
+  response: 7E8046220957A
+- expected_values:
+    A200_EOT: 112.05
+  response: 7E8046220957B
+- expected_values:
+    A200_EOT: 113.4
+  response: 7E8046220957C
+- expected_values:
+    A200_EOT: 116.1
+  response: 7E8046220957E
