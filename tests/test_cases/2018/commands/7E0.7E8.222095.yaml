@@ -4,6 +4,18 @@ test_cases:
     A200_EOT: 44.55
   response: '7E80462209549'
 - expected_values:
+    A200_EOT: 51.3
+  response: 7E8046220954E
+- expected_values:
+    A200_EOT: 60.75
+  response: '7E80462209555'
+- expected_values:
+    A200_EOT: 75.6
+  response: '7E80462209560'
+- expected_values:
+    A200_EOT: 90.45
+  response: 7E8046220956B
+- expected_values:
     A200_EOT: 108
   response: '7E80462209578'
 - expected_values:
