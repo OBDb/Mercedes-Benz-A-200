@@ -1,0 +1,5 @@
+command_id: 7E5.7ED.223008
+test_cases:
+- expected_values:
+    A200_KLEMME_15_STAT: 1
+  response: 7ED0462300801
