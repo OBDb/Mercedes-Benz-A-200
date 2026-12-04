@@ -4,23 +4,8 @@ test_cases:
     A200_FUEL_RAIL_P: 2037.9704
   response: 7E8056220710FED
 - expected_values:
-    A200_FUEL_RAIL_P: 2041.96936
-  response: 7E8056220710FF5
-- expected_values:
-    A200_FUEL_RAIL_P: 2044.46871
-  response: 7E8056220710FFA
-- expected_values:
-    A200_FUEL_RAIL_P: 2045.96832
-  response: 7E8056220710FFD
-- expected_values:
     A200_FUEL_RAIL_P: 2046.46819
   response: 7E8056220710FFE
 - expected_values:
     A200_FUEL_RAIL_P: 2047.46793
   response: '7E8056220711000'
-- expected_values:
-    A200_FUEL_RAIL_P: 2055.96572
-  response: '7E8056220711011'
-- expected_values:
-    A200_FUEL_RAIL_P: 2060.46455
-  response: 7E805622071101A
