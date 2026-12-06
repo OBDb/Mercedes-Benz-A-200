@@ -4,5 +4,5 @@ test_cases:
     A200_EOT: 29
   response: '7E80462209545'
 - expected_values:
-    A200_EOT: 96
-  response: '7E80462209588'
+    A200_EOT: 98
+  response: 7E8046220958A
