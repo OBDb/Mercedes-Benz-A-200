@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.222030
 test_cases:
 - expected_values:
+    A200_FUEL_TANK_LEVEL: 8
+  response: '7E80462203008'
+- expected_values:
     A200_FUEL_TANK_LEVEL: 30
   response: 7E8046220301E
 - expected_values:
